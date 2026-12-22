@@ -1,0 +1,30 @@
+{
+  "dataset": "ml1m",
+  "backbone": "gru4rec",
+  "variant": "ebg_cpr_final",
+  "seed": 26112104,
+  "tau": 50.0,
+  "alpha_uc": 1.5,
+  "beta_intra": 2.0,
+  "gamma_h": 0.11595280468463898,
+  "base_scale": 4.5,
+  "k_pos": 8,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.06257321617336739,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.7484017972336662,
+      "MRR": 0.05285329151350761,
+      "NDCG@5": 0.04460818800810553,
+      "NDCG@10": 0.05887657826784856,
+      "Hit@5": 0.06823451473998013,
+      "Hit@10": 0.11295130838025837
+    },
+    "warm": 6038,
+    "repeated": 0,
+    "catalog": 3704
+  },
+  "checkpoint_sha256": "16c38fdab48a4e86425436cc6c936821cedd6a892da3b834e2f83081cb7a7acb",
+  "weights_sha256": "482337eaba479f4f2ee4eabd25e2056bee70797016fcadb219e98f6a9c242048",
+  "test_used_for_selection": false
+}

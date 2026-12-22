@@ -1,0 +1,30 @@
+{
+  "alpha": 0.5,
+  "arm": "duorec",
+  "best_epoch": 5,
+  "dataset": "yelp",
+  "freeze_sha256": "0b1dcfcb21d65a2003165c41b2967934099d328beb16e23f76ff37026fbb2209",
+  "gate_sha256": "8a5cb374c6d98c78be21d18970562b114f0f75dff756be31f9759316a89a85c1",
+  "metrics": {
+    "auc_rows": 30358,
+    "catalog_count": 20019,
+    "metrics": {
+      "AUC": 0.8823617580718897,
+      "Hit@10": 0.026747480071150933,
+      "Hit@5": 0.016041899993411952,
+      "MRR": 0.013980442065713613,
+      "NDCG@10": 0.013314688974360727,
+      "NDCG@5": 0.009873986071359865
+    },
+    "rows_no_negative": 0,
+    "rows_oov_target": 73,
+    "rows_repeated_target": 2027,
+    "rows_total": 30431,
+    "rows_warm": 30358
+  },
+  "plan_sha256": "ccb102a819634eff1bef2f90d14e9412d076eec45381de6696301e0df119e832",
+  "seed": 26112105,
+  "test_labels_opened": true,
+  "test_used_for_selection": false,
+  "valid_checkpoint_sha256": "f3e2948dbba11a0033a9dcf1ba5908210f7ceb47137f0baa6288df3e977b8914"
+}

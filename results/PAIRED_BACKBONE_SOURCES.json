@@ -1,0 +1,470 @@
+[
+  {
+    "dataset": "kuairand",
+    "backbone": "core",
+    "policy": "ordinary",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/core/base/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/core/base/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "core",
+    "policy": "ordinary",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/core/item_cpr/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/core/item_cpr/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "core",
+    "policy": "ordinary",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/core/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/kuairand/core/selected/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "core",
+    "policy": "randomized",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/core/base/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/core/base/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "core",
+    "policy": "randomized",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/core/item_cpr/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/core/item_cpr/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "core",
+    "policy": "randomized",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/core/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/kuairand/core/selected/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "dien",
+    "policy": "ordinary",
+    "method": "Base",
+    "paired_seeds": [
+      26112103
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/dien/base/runs/seed-26112103/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "dien",
+    "policy": "ordinary",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/dien/item_cpr/runs/seed-26112103/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "dien",
+    "policy": "ordinary",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/dien/selected/seed-26112103/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "dien",
+    "policy": "randomized",
+    "method": "Base",
+    "paired_seeds": [
+      26112103
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/dien/base/runs/seed-26112103/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "dien",
+    "policy": "randomized",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/dien/item_cpr/runs/seed-26112103/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "dien",
+    "policy": "randomized",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/dien/selected/seed-26112103/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "din",
+    "policy": "ordinary",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/din/base/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/din/base/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "din",
+    "policy": "ordinary",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/din/item_cpr/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/din/item_cpr/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "din",
+    "policy": "ordinary",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/din/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/kuairand/din/selected/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "din",
+    "policy": "randomized",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/din/base/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/din/base/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "din",
+    "policy": "randomized",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/din/item_cpr/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/din/item_cpr/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "din",
+    "policy": "randomized",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/din/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/kuairand/din/selected/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "gru4rec",
+    "policy": "ordinary",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/gru4rec/base/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/gru4rec/base/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "gru4rec",
+    "policy": "ordinary",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/gru4rec/item_cpr/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/gru4rec/item_cpr/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "gru4rec",
+    "policy": "ordinary",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/gru4rec/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/kuairand/gru4rec/selected/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "gru4rec",
+    "policy": "randomized",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/gru4rec/base/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/gru4rec/base/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "gru4rec",
+    "policy": "randomized",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_kuairand_cpr_sweep_runs/gru4rec/item_cpr/runs/seed-26112103/TEST_RESULT.json",
+      "native_kuairand_cpr_sweep_runs/gru4rec/item_cpr/runs/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "kuairand",
+    "backbone": "gru4rec",
+    "policy": "randomized",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/kuairand/gru4rec/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/kuairand/gru4rec/selected/seed-26112104/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "core",
+    "policy": "catalog",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_category_cpr_runs/ml1m/core/base/seed-26112103/TEST_RESULT.json",
+      "native_category_cpr_runs/ml1m/core/base/seed-26112104/TEST_RESULT.json",
+      "native_category_cpr_runs/ml1m/core/base/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "core",
+    "policy": "catalog",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_catalog_item_main_runs/ml1m/core/runs/seed-26112103/TEST_RESULT.json",
+      "native_catalog_item_main_runs/ml1m/core/runs/seed-26112104/TEST_RESULT.json",
+      "native_catalog_item_main_runs/ml1m/core/runs/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "core",
+    "policy": "catalog",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/ml1m/core/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/ml1m/core/selected/seed-26112104/TEST_RESULT.json",
+      "native_ebg_cpr_runs/ml1m/core/selected/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "din",
+    "policy": "catalog",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_category_cpr_runs/ml1m/din/base/seed-26112103/TEST_RESULT.json",
+      "native_category_cpr_runs/ml1m/din/base/seed-26112104/TEST_RESULT.json",
+      "native_category_cpr_runs/ml1m/din/base/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "din",
+    "policy": "catalog",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_catalog_item_main_runs/ml1m/din/runs/seed-26112103/TEST_RESULT.json",
+      "native_catalog_item_main_runs/ml1m/din/runs/seed-26112104/TEST_RESULT.json",
+      "native_catalog_item_main_runs/ml1m/din/runs/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "din",
+    "policy": "catalog",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/ml1m/din/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/ml1m/din/selected/seed-26112104/TEST_RESULT.json",
+      "native_ebg_cpr_runs/ml1m/din/selected/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "gru4rec",
+    "policy": "catalog",
+    "method": "Base",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_category_cpr_runs/ml1m/gru4rec/base/seed-26112103/TEST_RESULT.json",
+      "native_category_cpr_runs/ml1m/gru4rec/base/seed-26112104/TEST_RESULT.json",
+      "native_category_cpr_runs/ml1m/gru4rec/base/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "gru4rec",
+    "policy": "catalog",
+    "method": "Item CPR Main",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_catalog_item_main_runs/ml1m/gru4rec/runs/seed-26112103/TEST_RESULT.json",
+      "native_catalog_item_main_runs/ml1m/gru4rec/runs/seed-26112104/TEST_RESULT.json",
+      "native_catalog_item_main_runs/ml1m/gru4rec/runs/seed-26112105/TEST_RESULT.json"
+    ]
+  },
+  {
+    "dataset": "ml1m",
+    "backbone": "gru4rec",
+    "policy": "catalog",
+    "method": "+ SeqCPR",
+    "paired_seeds": [
+      26112103,
+      26112104,
+      26112105
+    ],
+    "sources": [
+      "native_ebg_cpr_runs/ml1m/gru4rec/selected/seed-26112103/TEST_RESULT.json",
+      "native_ebg_cpr_runs/ml1m/gru4rec/selected/seed-26112104/TEST_RESULT.json",
+      "native_ebg_cpr_runs/ml1m/gru4rec/selected/seed-26112105/TEST_RESULT.json"
+    ]
+  }
+]

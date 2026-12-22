@@ -1,0 +1,30 @@
+{
+  "alpha": null,
+  "arm": "item_cpr",
+  "best_epoch": 4,
+  "dataset": "yelp",
+  "freeze_sha256": "ddc1359357f4f6bbce9fd80db3e21a0ad18c6dd71e14dced5e65f119c8e6db8e",
+  "gate_sha256": "12c48f29707e39b5ea960cd92f3d531c441a8174782015eea328947cf1cfbe8a",
+  "metrics": {
+    "auc_rows": 30358,
+    "catalog_count": 20019,
+    "metrics": {
+      "AUC": 0.8987111410204145,
+      "Hit@10": 0.02094999670597536,
+      "Hit@5": 0.01189142894788853,
+      "MRR": 0.011517873751453163,
+      "NDCG@10": 0.010455563126138214,
+      "NDCG@5": 0.007560215762546147
+    },
+    "rows_no_negative": 0,
+    "rows_oov_target": 73,
+    "rows_repeated_target": 2027,
+    "rows_total": 30431,
+    "rows_warm": 30358
+  },
+  "plan_sha256": "ccb102a819634eff1bef2f90d14e9412d076eec45381de6696301e0df119e832",
+  "seed": 26112104,
+  "test_labels_opened": true,
+  "test_used_for_selection": false,
+  "valid_checkpoint_sha256": "1370ec869f0560813a1709e11ef3a30398774e507986e6c1f4b063077136fafa"
+}

@@ -1,0 +1,28 @@
+{
+  "alpha": null,
+  "alpha_choice_sha256": "52146302af75439af56771be47ff6cb0c7f175cc678b4512255469d7a845f2f3",
+  "arm": "base",
+  "backbone": "din",
+  "best_epoch": 5,
+  "dataset": "ml1m",
+  "freeze_sha256": "9c22e3932b735a61bf63cf4b90ed8c38639a8e765e8269cc1efbab003daffe6e",
+  "gate_sha256": "1fe987a37b0a5c28dc21e2d092c4b40604e1b06e2794d1e4f8fde6ee4dd142a8",
+  "inputs_sha256": "b1a3f6eef25ad4cb1732c6c842ac2da471dff8bde2c200164089a0553866db3f",
+  "metrics": {
+    "catalog": 3704,
+    "metrics": {
+      "AUC": 0.9143400798290426,
+      "Hit@10": 0.11626366346472342,
+      "Hit@5": 0.06840013249420338,
+      "MRR": 0.0529572108302272,
+      "NDCG@10": 0.05734322034078,
+      "NDCG@5": 0.04192757887194747
+    },
+    "repeated": 0,
+    "warm": 6038
+  },
+  "plan_sha256": "fb437ace4602bfb5f894fd317d44779a7a12f8711f72a63dad557d6711654aba",
+  "seed": 26112103,
+  "test_labels_opened": true,
+  "test_used_for_selection": false
+}

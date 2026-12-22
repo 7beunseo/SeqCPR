@@ -1,0 +1,27 @@
+{
+  "arm": "sh_cpr_v3_s4_k8",
+  "backbone": "core",
+  "best_epoch": 5,
+  "dataset": "ml1m",
+  "freeze_sha256": "3d52a7c5c7cac70f3e5c4445aafc88acfceee5b9441a6edc7d8a4e4c96ca24ff",
+  "gate_sha256": "62f3302305b7295368a87840d1c93748b7dff4aed688c4a7bc01aba59c8ce3da",
+  "inputs_sha256": "b1a3f6eef25ad4cb1732c6c842ac2da471dff8bde2c200164089a0553866db3f",
+  "metrics": {
+    "catalog": 3704,
+    "metrics": {
+      "AUC": 0.9290344218151497,
+      "Hit@10": 0.24378933421662802,
+      "Hit@5": 0.15899304405432263,
+      "MRR": 0.1128512409240776,
+      "NDCG@10": 0.13111648740595214,
+      "NDCG@5": 0.10381571463715458
+    },
+    "repeated": 0,
+    "warm": 6038
+  },
+  "plan_sha256": "eda061fb1189d049b9e6bd490cfe5cf37ca4aad47642766f006f457cc73aca7e",
+  "seed": 26112104,
+  "test_labels_opened": true,
+  "test_outcomes_accessed": true,
+  "test_used_for_selection": false
+}

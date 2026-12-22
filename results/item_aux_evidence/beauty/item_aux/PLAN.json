@@ -1,0 +1,27 @@
+{
+  "alphas": [
+    0.025,
+    0.075,
+    0.1,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "arm": "item_aux",
+  "dataset": "beauty",
+  "parent_sha256": "2f99448eeee4c6a467ab750ac87170858cb1c939456d09be0b745e7a70ccfb22",
+  "seeds": [
+    26112103,
+    26112104,
+    26112105
+  ],
+  "selection": "max VALID NDCG@10, then earliest best epoch, then lowest alpha",
+  "source_sha256": "71a5b19346cdb4127fdd6c7f1c606a8168e56ff9b1c982a306bfb83326a2e477",
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false,
+  "tuning_seed": 26112111
+}

@@ -1,0 +1,32 @@
+{
+  "dataset": "beauty",
+  "variant": "sh_cpr_v3_s4_k8",
+  "alpha_cat": 0.5,
+  "alpha_intra": 0.2,
+  "alpha_cross": 0.2,
+  "scale": 4.0,
+  "k_pos": 8,
+  "flat_item": false,
+  "seed": 26112103,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.0323462306426535,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.7572782755340356,
+      "MRR": 0.020703895767420523,
+      "NDCG@5": 0.015793425132032773,
+      "NDCG@10": 0.02168167618465388,
+      "Hit@5": 0.02578177727784027,
+      "Hit@10": 0.044139482564679415
+    },
+    "rows_total": 22363,
+    "rows_warm": 22225,
+    "rows_oov_target": 138,
+    "rows_repeated_target": 0,
+    "rows_no_negative": 0,
+    "auc_rows": 22225,
+    "catalog_count": 12068
+  },
+  "checkpoint_sha256": "3452d652058bf833e68e3f81bee10eda94cefb2ea9110d3a66e4197d1335e412",
+  "weights_sha256": "9e4169b43441a874c191d0bd261303a4cec4ce2bc375046ad4f6ca7f60fab799"
+}

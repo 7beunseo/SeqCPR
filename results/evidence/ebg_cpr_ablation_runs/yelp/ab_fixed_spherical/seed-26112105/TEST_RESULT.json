@@ -1,0 +1,37 @@
+{
+  "dataset": "yelp",
+  "variant": "ab_fixed_spherical",
+  "seed": 26112105,
+  "tau": 20.0,
+  "alpha_uc": 1.0,
+  "beta_intra": 2.0,
+  "base_scale": 4.5,
+  "k_pos": 8,
+  "gauge_mode": "fixed_1",
+  "pair_mode": "both",
+  "agg_mode": "lse",
+  "beta_temp": 0.0,
+  "gamma_h": 1.0,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.027384827088765315,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.9220099750949506,
+      "MRR": 0.025905672115846236,
+      "NDCG@5": 0.020542987324761966,
+      "NDCG@10": 0.02620984432509994,
+      "Hit@5": 0.03099677185585348,
+      "Hit@10": 0.048619803676131494
+    },
+    "rows_total": 30431,
+    "rows_warm": 30358,
+    "rows_oov_target": 73,
+    "rows_repeated_target": 2027,
+    "rows_no_negative": 0,
+    "auc_rows": 30358,
+    "catalog_count": 20019
+  },
+  "checkpoint_sha256": "aeb4c099c36eaf8330061a6c188aa54fc21afa5b45c0b1d91cb5d4a0f820f1d5",
+  "weights_sha256": "1a9b48c448414f901afee3432d95a67e7c68fd87a98bf5f8503663487e5b7620",
+  "test_used_for_selection": false
+}

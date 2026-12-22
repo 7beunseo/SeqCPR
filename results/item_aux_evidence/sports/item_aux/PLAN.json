@@ -1,0 +1,27 @@
+{
+  "alphas": [
+    0.025,
+    0.075,
+    0.1,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "arm": "item_aux",
+  "dataset": "sports",
+  "parent_sha256": "f08d65eff961f73681764ce57d6bf34d37f726b49f7e55210fc8757bb3a982fd",
+  "seeds": [
+    26112103,
+    26112104,
+    26112105
+  ],
+  "selection": "max VALID NDCG@10, then earliest best epoch, then lowest alpha",
+  "source_sha256": "99c6711e76c7f5dafc52533589ffecea91d3edf65559dfdd7a94e2b397dc7dfa",
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false,
+  "tuning_seed": 26112111
+}

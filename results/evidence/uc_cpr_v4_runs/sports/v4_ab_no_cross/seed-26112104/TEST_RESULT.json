@@ -1,0 +1,35 @@
+{
+  "dataset": "sports",
+  "variant": "v4_ab_no_cross",
+  "alpha_cat": 0.1,
+  "alpha_uc": 0.5,
+  "beta_intra": 2.0,
+  "scale": 4.5,
+  "k_pos": 8,
+  "split_lse": false,
+  "drop_intra": false,
+  "drop_cross": true,
+  "use_l2_norm": true,
+  "seed": 26112104,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.02397655851018229,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.742825069188,
+      "MRR": 0.017593205909616733,
+      "NDCG@5": 0.014446847997388719,
+      "NDCG@10": 0.018540369965743805,
+      "Hit@5": 0.021626371134605027,
+      "Hit@10": 0.03443779938210368
+    },
+    "rows_total": 35598,
+    "rows_warm": 35281,
+    "rows_oov_target": 317,
+    "rows_repeated_target": 0,
+    "rows_no_negative": 0,
+    "auc_rows": 35281,
+    "catalog_count": 18284
+  },
+  "checkpoint_sha256": "df34b918168b34903ce352604303880c80dbc97a4dd17d27238b7fa405c48bdd",
+  "weights_sha256": "6a4270dbf099a662f7424b91a5de9d335f39c65f14dac0b7c7bcd128110e049c"
+}

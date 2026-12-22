@@ -1,0 +1,32 @@
+{
+  "dataset": "ml1m",
+  "variant": "ab_no_cat",
+  "alpha_cat": 0.0,
+  "alpha_intra": 0.2,
+  "alpha_cross": 0.2,
+  "scale": 4.0,
+  "k_pos": 8,
+  "flat_item": false,
+  "seed": 26112104,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.12194159036454641,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.9312251271612014,
+      "MRR": 0.09947372573636504,
+      "NDCG@5": 0.08868558819377748,
+      "NDCG@10": 0.11286869016852669,
+      "Hit@5": 0.134978469691951,
+      "Hit@10": 0.21000331235508446
+    },
+    "rows_total": 6040,
+    "rows_warm": 6038,
+    "rows_oov_target": 2,
+    "rows_repeated_target": 0,
+    "rows_no_negative": 0,
+    "auc_rows": 6038,
+    "catalog_count": 3704
+  },
+  "checkpoint_sha256": "3e14022495b39ac1daaf967a275dec57ccf93698da07878a4c38797ffc389233",
+  "weights_sha256": "13bfc8152cc6c1418ff0638bf5f3ecdbc0a49a31364c3a865b4373a096354c82"
+}

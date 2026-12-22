@@ -1,0 +1,29 @@
+{
+  "alpha": null,
+  "alpha_choice_sha256": null,
+  "arm": "base",
+  "backbone": "din",
+  "best_epoch": 4,
+  "dataset": "sports",
+  "freeze_sha256": "ce6f67742da8cde249e13d46c44e4081be7c332e05c0e5f0fc491868dc02f207",
+  "gate_sha256": "ec389d3375efea1d716eb9fcc4c88bd6169cdf2beb13067559b5bca6944a4da8",
+  "inputs_sha256": "b1af5a25de052db56e8031cfcf69b2fb86585d2791f2e0447bfad5d02f7fdb90",
+  "metrics": {
+    "catalog": 18284,
+    "metrics": {
+      "AUC": 0.8123625268454349,
+      "Hit@10": 0.022505031036535245,
+      "Hit@5": 0.013916839091862476,
+      "MRR": 0.01166078397547954,
+      "NDCG@10": 0.011479033423917857,
+      "NDCG@5": 0.008761396980653102
+    },
+    "repeated": 0,
+    "warm": 35281
+  },
+  "plan_sha256": "88ec137bfb0ba2aef1304f66bd2d6011198e849c1b805af4ec00971fffc80cbc",
+  "seed": 26112103,
+  "test_labels_opened": true,
+  "test_outcomes_accessed": true,
+  "test_used_for_selection": false
+}

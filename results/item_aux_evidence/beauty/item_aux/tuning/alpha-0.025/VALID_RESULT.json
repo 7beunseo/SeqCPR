@@ -1,0 +1,10 @@
+{
+  "alpha": 0.025,
+  "best": 0.015009114687804317,
+  "checkpoint": "pmixer_ssl_full9_runs/beauty/item_aux/tuning/alpha-0.025/CHECKPOINT.json",
+  "checkpoint_sha256": "3c96a82e6d27cc35bb5e0df9b7687de415b9ef542e86d8bd91c7b147c3c1b228",
+  "epoch": 5,
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false
+}

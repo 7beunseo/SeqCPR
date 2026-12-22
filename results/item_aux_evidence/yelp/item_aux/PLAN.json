@@ -1,0 +1,27 @@
+{
+  "alphas": [
+    0.025,
+    0.075,
+    0.1,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "arm": "item_aux",
+  "dataset": "yelp",
+  "parent_sha256": "ccb102a819634eff1bef2f90d14e9412d076eec45381de6696301e0df119e832",
+  "seeds": [
+    26112103,
+    26112104,
+    26112105
+  ],
+  "selection": "max VALID NDCG@10, then earliest best epoch, then lowest alpha",
+  "source_sha256": "1c0d67f44b6de4b349cadd3f9c79761b0ca366cefb143286e1aba95172bd6cfe",
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false,
+  "tuning_seed": 26112111
+}

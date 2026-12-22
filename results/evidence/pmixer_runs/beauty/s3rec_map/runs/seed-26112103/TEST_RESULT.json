@@ -1,0 +1,30 @@
+{
+  "alpha": 0.5,
+  "arm": "s3rec_map",
+  "best_epoch": 5,
+  "dataset": "beauty",
+  "freeze_sha256": "5da12732d2650b77be32d329ea0ee836e53483829ea3485597ea08f7678addae",
+  "gate_sha256": "b739df22bd330988b12a5b2c9c12392668a3814e6b073bb40143d8aacc3e482b",
+  "metrics": {
+    "auc_rows": 22225,
+    "catalog_count": 12068,
+    "metrics": {
+      "AUC": 0.7254818962564273,
+      "Hit@10": 0.021462317210348705,
+      "Hit@5": 0.01250843644544432,
+      "MRR": 0.011341741717807361,
+      "NDCG@10": 0.010767623804677601,
+      "NDCG@5": 0.007896489620556411
+    },
+    "rows_no_negative": 0,
+    "rows_oov_target": 138,
+    "rows_repeated_target": 0,
+    "rows_total": 22363,
+    "rows_warm": 22225
+  },
+  "plan_sha256": "2f99448eeee4c6a467ab750ac87170858cb1c939456d09be0b745e7a70ccfb22",
+  "seed": 26112103,
+  "test_labels_opened": true,
+  "test_used_for_selection": false,
+  "valid_checkpoint_sha256": "ce75e2e64941fe4dc1e27bf2241610e1640282f5e2f47577da3c41a33f1e7f0b"
+}

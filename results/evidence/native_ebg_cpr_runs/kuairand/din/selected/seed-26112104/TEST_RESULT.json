@@ -1,0 +1,31 @@
+{
+  "dataset": "kuairand",
+  "backbone": "din",
+  "variant": "ebg_cpr_final",
+  "seed": 26112104,
+  "tau": 150.0,
+  "alpha_uc": 0.2,
+  "beta_intra": 2.0,
+  "gamma_h": 0.4568261206150055,
+  "base_scale": 4.5,
+  "k_pos": 8,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.6774690571179046,
+  "policies": {
+    "randomized": {
+      "auc": 0.6578333255936214,
+      "mrr": 0.5106245863962565,
+      "ndcg5": 0.6144953940111773,
+      "ndcg10": 0.668094434375931
+    },
+    "ordinary": {
+      "auc": 0.5515780526999547,
+      "mrr": 0.6477227854809627,
+      "ndcg5": 0.7815367073620041,
+      "ndcg10": 0.7929202891850576
+    }
+  },
+  "checkpoint_sha256": "bdbd03f0a9367a1c743d4fe063bf5aa2b6d07645594155488ab0cf95b33343e5",
+  "weights_sha256": "f9fdcd70952b5a4bbbf95b0e987d2f223b344f3ee8698f1142e29364bdc86b3a",
+  "test_used_for_selection": false
+}

@@ -1,0 +1,30 @@
+{
+  "alpha": 1.0,
+  "arm": "item_aux",
+  "best_epoch": 4,
+  "dataset": "ml1m",
+  "freeze_sha256": "f41bf4218ac578d3a721a903b47002bc0ce0264a6e249b63f025799210153a73",
+  "gate_sha256": "152f6c29e85d150d1e08af221038e9c0499073078b8f5f843229135e55c1d4d2",
+  "metrics": {
+    "auc_rows": 6038,
+    "catalog_count": 3704,
+    "metrics": {
+      "AUC": 0.9243154769729168,
+      "Hit@10": 0.17406425968863862,
+      "Hit@5": 0.11195760185491885,
+      "MRR": 0.08401871477073355,
+      "NDCG@10": 0.09332418822189954,
+      "NDCG@5": 0.07333594855313993
+    },
+    "rows_no_negative": 0,
+    "rows_oov_target": 2,
+    "rows_repeated_target": 0,
+    "rows_total": 6040,
+    "rows_warm": 6038
+  },
+  "plan_sha256": "1c525d59a6dd0c76fed71274be2b954ef81466803de42b06c1da587978799ae5",
+  "seed": 26112105,
+  "test_labels_opened": true,
+  "test_used_for_selection": false,
+  "valid_checkpoint_sha256": "71fcafa1c399993c0572ee16f60611a8ac64766692ef0da65fd002c29c9e2b4b"
+}

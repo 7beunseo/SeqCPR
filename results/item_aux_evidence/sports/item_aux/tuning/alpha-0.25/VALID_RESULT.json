@@ -1,0 +1,10 @@
+{
+  "alpha": 0.25,
+  "best": 0.015026958989227526,
+  "checkpoint": "pmixer_ssl_alpha9_runs/sports/item_aux/tuning/alpha-0.25/CHECKPOINT.json",
+  "checkpoint_sha256": "88ef1e89e05ec7de232c586c8ef2732e4dbc3f6525abc43f4e575e060da17fe3",
+  "epoch": 5,
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false
+}

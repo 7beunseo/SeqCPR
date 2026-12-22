@@ -1,0 +1,29 @@
+{
+  "alpha": null,
+  "alpha_choice_sha256": null,
+  "arm": "base",
+  "backbone": "gru4rec",
+  "best_epoch": 1,
+  "dataset": "yelp",
+  "freeze_sha256": "256f00526a751593988bbd2a1b4042b5e89639516734e2124555f797c4cc1dfb",
+  "gate_sha256": "60625906bd571f16a2d8abf7913e2660737886923e8928a39630617a31d50ea2",
+  "inputs_sha256": "b6955047f4581abde39bbd084d0e9fffd0afd6efab99d0f0057972800d72c032",
+  "metrics": {
+    "catalog": 20019,
+    "metrics": {
+      "AUC": 0.6555631442025697,
+      "Hit@10": 0.010244416628236379,
+      "Hit@5": 0.006225706568285131,
+      "MRR": 0.0057023035321412,
+      "NDCG@10": 0.005274138598279188,
+      "NDCG@5": 0.004005759627166895
+    },
+    "repeated": 2027,
+    "warm": 30358
+  },
+  "plan_sha256": "b0d189fbfa8f94793204db96776577edd30a3c232b5cc96a487da9f30e55f30a",
+  "seed": 26112104,
+  "test_labels_opened": true,
+  "test_outcomes_accessed": true,
+  "test_used_for_selection": false
+}

@@ -1,0 +1,50 @@
+{
+  "alpha": null,
+  "alpha_choice_sha256": null,
+  "arm": "item_cpr",
+  "backbone": "din",
+  "best_epoch": 4,
+  "dataset": "kuairand",
+  "freeze_sha256": "73c76e0f7f2974ba43fcd96ae47860a513b4106bd0eeb36b26411acc213a8a8a",
+  "gate_sha256": "a17d20c4f6f719bf0600cf8c4f2247a086fe27d9e63f6600a560785ce2fd4e6a",
+  "learning_rate": 0.001,
+  "plan_sha256": "290c6d27b3559f43dcbcfb6acdaeb038bf2545306f336a14ccde135c7e4bfdaf",
+  "policies": {
+    "ordinary": {
+      "coverage": {
+        "candidates": 107816,
+        "mixed_supported_readers": 9148,
+        "mixed_supported_slates": 16272,
+        "supported_candidates": 100690,
+        "supported_slates": 34399,
+        "total_slates": 36564
+      },
+      "metrics": {
+        "AUC": 0.5099772297781272,
+        "MRR": 0.6256387202275797,
+        "NDCG@10": 0.7750290329486459,
+        "NDCG@5": 0.7621285142443008
+      }
+    },
+    "randomized": {
+      "coverage": {
+        "candidates": 938384,
+        "mixed_supported_readers": 14526,
+        "mixed_supported_slates": 37498,
+        "supported_candidates": 801441,
+        "supported_slates": 151748,
+        "total_slates": 169167
+      },
+      "metrics": {
+        "AUC": 0.5966820017498574,
+        "MRR": 0.4611778358926956,
+        "NDCG@10": 0.6183914878809026,
+        "NDCG@5": 0.5565891461954732
+      }
+    }
+  },
+  "seed": 26112103,
+  "test_labels_opened": true,
+  "test_outcomes_accessed": true,
+  "test_used_for_selection": false
+}

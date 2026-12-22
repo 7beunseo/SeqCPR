@@ -1,0 +1,10 @@
+{
+  "alpha": 0.075,
+  "best": 0.6644111060751803,
+  "checkpoint": "pmixer_runs/kuairand/item_aux/tuning/alpha-0.075/CHECKPOINT.json",
+  "checkpoint_sha256": "13af8f157a9995578f1f633549d8dfb869d5523411bdd2cf9f9d2bd850128e0f",
+  "epoch": 5,
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false
+}

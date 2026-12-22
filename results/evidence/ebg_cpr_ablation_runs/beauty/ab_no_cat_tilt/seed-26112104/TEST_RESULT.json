@@ -1,0 +1,37 @@
+{
+  "dataset": "beauty",
+  "variant": "ab_no_cat_tilt",
+  "seed": 26112104,
+  "tau": 20.0,
+  "alpha_uc": 1.5,
+  "beta_intra": 1.0,
+  "base_scale": 4.5,
+  "k_pos": 8,
+  "gauge_mode": "eb_degree",
+  "pair_mode": "both",
+  "agg_mode": "lse",
+  "beta_temp": 0.0,
+  "gamma_h": 0.5002946853637695,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.03919134035274619,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.7308969288430839,
+      "MRR": 0.02585477425007679,
+      "NDCG@5": 0.022393231138758636,
+      "NDCG@10": 0.028165338177275474,
+      "Hit@5": 0.03446569178852643,
+      "Hit@10": 0.05250843644544432
+    },
+    "rows_total": 22363,
+    "rows_warm": 22225,
+    "rows_oov_target": 138,
+    "rows_repeated_target": 0,
+    "rows_no_negative": 0,
+    "auc_rows": 22225,
+    "catalog_count": 12068
+  },
+  "checkpoint_sha256": "2da5be1dc417d4c621e705a66a318e493d32656d5a1786ba199a55816e20bfe7",
+  "weights_sha256": "0a83f7f80c7d2855b337c7274e2a9e1b3d77e68c3c80a764d558705c4d0dcde3",
+  "test_used_for_selection": false
+}

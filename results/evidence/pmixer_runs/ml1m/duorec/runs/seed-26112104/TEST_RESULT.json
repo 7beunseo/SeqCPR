@@ -1,0 +1,30 @@
+{
+  "alpha": 0.5,
+  "arm": "duorec",
+  "best_epoch": 5,
+  "dataset": "ml1m",
+  "freeze_sha256": "297c3dd70fc25d548ccdeb06e4a3b866ca2b6518f6c3693bdb26a1e88c8c2ddc",
+  "gate_sha256": "5f9b8c394b4d67cd96c46c7742d376217113b4fb5ad17f8cf46f05e0fd721ae6",
+  "metrics": {
+    "auc_rows": 6038,
+    "catalog_count": 3704,
+    "metrics": {
+      "AUC": 0.9201334186725563,
+      "Hit@10": 0.17837032129844319,
+      "Hit@5": 0.1058297449486585,
+      "MRR": 0.07801309476676278,
+      "NDCG@10": 0.08981978371064725,
+      "NDCG@5": 0.06646214356616774
+    },
+    "rows_no_negative": 0,
+    "rows_oov_target": 2,
+    "rows_repeated_target": 0,
+    "rows_total": 6040,
+    "rows_warm": 6038
+  },
+  "plan_sha256": "1c525d59a6dd0c76fed71274be2b954ef81466803de42b06c1da587978799ae5",
+  "seed": 26112104,
+  "test_labels_opened": true,
+  "test_used_for_selection": false,
+  "valid_checkpoint_sha256": "b55b642bb11d3e89ea0547069f61ecbf8d945d0ab620a340e9e6051f7912e345"
+}

@@ -1,0 +1,27 @@
+{
+  "alphas": [
+    0.025,
+    0.075,
+    0.1,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "arm": "item_aux",
+  "dataset": "ml1m",
+  "parent_sha256": "1c525d59a6dd0c76fed71274be2b954ef81466803de42b06c1da587978799ae5",
+  "seeds": [
+    26112103,
+    26112104,
+    26112105
+  ],
+  "selection": "max VALID NDCG@10, then earliest best epoch, then lowest alpha",
+  "source_sha256": "035110ef4dfaa2c10bc7d130f2c1bf870c94fb35b6c94f6a0ff655e457aab5b6",
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false,
+  "tuning_seed": 26112111
+}

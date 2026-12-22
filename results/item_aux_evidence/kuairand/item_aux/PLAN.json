@@ -1,0 +1,27 @@
+{
+  "alphas": [
+    0.025,
+    0.075,
+    0.1,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "arm": "item_aux",
+  "dataset": "kuairand",
+  "parent_sha256": "71d5ca0714da703134cd4d380d673fc9e6075221a511caf84ec87e49111c422d",
+  "seeds": [
+    26112103,
+    26112104,
+    26112105
+  ],
+  "selection": "max VALID NDCG@10, then earliest best epoch, then lowest alpha",
+  "source_sha256": "4719e36a2fb43c95d801efe1b3b33117a33ce6f2e012c759890fc0b2b0c4e8b8",
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false,
+  "tuning_seed": 26112111
+}

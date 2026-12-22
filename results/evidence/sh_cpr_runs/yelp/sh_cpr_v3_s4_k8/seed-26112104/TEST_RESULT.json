@@ -1,0 +1,32 @@
+{
+  "dataset": "yelp",
+  "variant": "sh_cpr_v3_s4_k8",
+  "alpha_cat": 0.5,
+  "alpha_intra": 0.2,
+  "alpha_cross": 0.2,
+  "scale": 4.0,
+  "k_pos": 8,
+  "flat_item": false,
+  "seed": 26112104,
+  "best_epoch": 4,
+  "valid_best_ndcg10": 0.02296226109213291,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.9213664167677034,
+      "MRR": 0.02148212461831767,
+      "NDCG@5": 0.016276684780050846,
+      "NDCG@10": 0.02151289196940293,
+      "Hit@5": 0.025363989722643126,
+      "Hit@10": 0.04166941168719942
+    },
+    "rows_total": 30431,
+    "rows_warm": 30358,
+    "rows_oov_target": 73,
+    "rows_repeated_target": 2027,
+    "rows_no_negative": 0,
+    "auc_rows": 30358,
+    "catalog_count": 20019
+  },
+  "checkpoint_sha256": "d25a17304306677c2cb8368f3238a29a376d993d57e1ce22ef8f87d8011165e8",
+  "weights_sha256": "4bf7e92d458f811da3e2d26ae88fd5af1b1e03374221e58601edaf3efa966b31"
+}

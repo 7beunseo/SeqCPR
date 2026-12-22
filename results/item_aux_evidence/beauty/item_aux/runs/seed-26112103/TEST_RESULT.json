@@ -1,0 +1,31 @@
+{
+  "alpha": 2.0,
+  "arm": "item_aux",
+  "best_epoch": 5,
+  "dataset": "beauty",
+  "freeze_sha256": "76a22bff58ed7610e47430dc01b06fec0585350d08267dabe85abfbafe9ac842",
+  "gate_sha256": "f64069f59a5342014ee8a95a466c25ba65f2ef0d085397dfe37c037981b40418",
+  "metrics": {
+    "auc_rows": 22225,
+    "catalog_count": 12068,
+    "metrics": {
+      "AUC": 0.7369844112287528,
+      "Hit@10": 0.02906636670416198,
+      "Hit@5": 0.01705286839145107,
+      "MRR": 0.014730331353778055,
+      "NDCG@10": 0.015002475064526531,
+      "NDCG@5": 0.011156477716985063
+    },
+    "rows_no_negative": 0,
+    "rows_oov_target": 138,
+    "rows_repeated_target": 0,
+    "rows_total": 22363,
+    "rows_warm": 22225
+  },
+  "plan_sha256": "7c80f049a8df31c27b37453b37eee00ef4e761a0a86b082c38a1abb0fed88211",
+  "seed": 26112103,
+  "selection_sha256": "897a3f9a4e0e4484c43543656778b68c44ffa06009f7d3e59a9703dd76b9ecf1",
+  "test_labels_opened": true,
+  "test_used_for_selection": false,
+  "valid_checkpoint_sha256": "99359aa72ce672c080ff819338e36ebba1c5a58b0030fd1c4ad8cc38fb89e852"
+}

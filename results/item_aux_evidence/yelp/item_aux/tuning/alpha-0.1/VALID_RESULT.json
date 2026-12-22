@@ -1,0 +1,10 @@
+{
+  "alpha": 0.1,
+  "best": 0.008113062882402593,
+  "checkpoint": "pmixer_ssl_full9_runs/yelp/item_aux/tuning/alpha-0.1/CHECKPOINT.json",
+  "checkpoint_sha256": "5e04b907d2686baae35bd9bc4a9f150f63f6f5c32d8a73e22ef4bc71db1c0237",
+  "epoch": 3,
+  "test_labels_opened": false,
+  "test_outcomes_accessed": false,
+  "test_used_for_selection": false
+}

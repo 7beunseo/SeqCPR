@@ -1,0 +1,282 @@
+[
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/PLAN.json",
+    "sha256": "7c80f049a8df31c27b37453b37eee00ef4e761a0a86b082c38a1abb0fed88211"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/ALPHA_SELECTION.json",
+    "sha256": "897a3f9a4e0e4484c43543656778b68c44ffa06009f7d3e59a9703dd76b9ecf1"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-0.025/VALID_RESULT.json",
+    "sha256": "b686987c7e40abb21426600037f487b2a424366f1cd6ffbc5992cba3729d8871"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-0.075/VALID_RESULT.json",
+    "sha256": "9372af2586e1014043185340a1076bf5ef0c89e87d3e0161868d06dcd452686c"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-0.1/VALID_RESULT.json",
+    "sha256": "38f5eff191180d258df2200e5aea3a35d6bd2a7c2581cf37caad0b380d2a71ad"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-0.125/VALID_RESULT.json",
+    "sha256": "cca3d645a23e53de45e5429c82874d704e467b17025a1cd549143b6603493c01"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-0.25/VALID_RESULT.json",
+    "sha256": "6744344704e9a67d8a482984d11a2d23cc8573a89c8cf0e9dee8b4e7a943458c"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-0.5/VALID_RESULT.json",
+    "sha256": "e53eda6805650d44673c7a09e2eaf7476e6882a1fad0f775b76ffa97dd4d809c"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-1/VALID_RESULT.json",
+    "sha256": "09f2f394a7382eafa0dd101f0e170275d152f23ffb2589532347fe4ec9ab3f8a"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-1.5/VALID_RESULT.json",
+    "sha256": "810112e4636845434ca041dd5830d7d76f19f6e8aefac753cb28fbedc4f73fd5"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/tuning/alpha-2/VALID_RESULT.json",
+    "sha256": "70e785e16482f7e86da2428e90fda141cdb098477933cc593b18f974031ae3e0"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/runs/seed-26112103/TEST_RESULT.json",
+    "sha256": "6626dd401cf82aa6b42c8846d00dd8e726bfa1ba6159187f3b037f81a0b127a8"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/runs/seed-26112104/TEST_RESULT.json",
+    "sha256": "d8f8148050a87df56747e8b9bb849e7ad6493ad8357d696e5a1057a487caf94c"
+  },
+  {
+    "path": "results/item_aux_evidence/beauty/item_aux/runs/seed-26112105/TEST_RESULT.json",
+    "sha256": "d519f50719b4f35f5a53d4735343e2312f3632923eaadf71a559513b2f1e777e"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/PLAN.json",
+    "sha256": "fa20fc147ae54039b9a133e2a6eab6ccb10c1f3c85fcac9c38718fa2ec1eeae4"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/ALPHA_SELECTION.json",
+    "sha256": "7f829ba1daa1c61681e048568ff2f556d9d22578654ff2693067f66f2d8ae7aa"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-0.025/VALID_RESULT.json",
+    "sha256": "25e1637ef8b0768dd596a546eea1ba8b48560dd2d0971122f3bccbb89435a977"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-0.075/VALID_RESULT.json",
+    "sha256": "d9d1c776aee14d0383b9afd6f1459f60a905d379a27a162c84503b7010fd1bf8"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-0.1/VALID_RESULT.json",
+    "sha256": "4c49b5e8834241b9a8a9748035a2a0efd690419708e7855c2b7485d906fe33ad"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-0.125/VALID_RESULT.json",
+    "sha256": "dca04514f29053b5432bedbfd0ad1843f99069eba1298075d58c6825eab3c97f"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-0.25/VALID_RESULT.json",
+    "sha256": "c72ddd3da502c31b659b4c0a2eb06a6430d78b92bf69a97452ca5bef32b86665"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-0.5/VALID_RESULT.json",
+    "sha256": "b1ac9f702d21c726b535d86cc8695a90a7faf75de84c76918b01561ab8070510"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-1/VALID_RESULT.json",
+    "sha256": "835f0a7f887120db39d50fc8500aa863fd1a1f723fb496a3194b92b14d8e37f0"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-1.5/VALID_RESULT.json",
+    "sha256": "a8998d4a04955ea4c45b6b0b3389e3dc63060811399b5f2bee91d562b607c026"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/tuning/alpha-2/VALID_RESULT.json",
+    "sha256": "6f167d46c2b5d0f6cb90cd1c9d3adc9d0ea0522243aabbc4e885ea02629a33d5"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/runs/seed-26112103/TEST_RESULT.json",
+    "sha256": "c7d78398c1c52ffefcadb618b84638e7537ed28d9e0d15e41ea4189fdafe2c0e"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/runs/seed-26112104/TEST_RESULT.json",
+    "sha256": "57333e6b580690a41086f69f9a3c3635df1132e31e44c92b6890586d79b37170"
+  },
+  {
+    "path": "results/item_aux_evidence/sports/item_aux/runs/seed-26112105/TEST_RESULT.json",
+    "sha256": "f83e5a9d980c69b82408130c5591acfdfe524beb377156de61aefdd80b08cea8"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/PLAN.json",
+    "sha256": "c8b7c8debc8d2a6b99629cc85f69d036179b17c9a42b1f5ccade2e39ec1187b1"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/ALPHA_SELECTION.json",
+    "sha256": "cf7ab1a6a42fe4c0e20225eace85230371ab877d8940d886b723f8af639bec4c"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-0.025/VALID_RESULT.json",
+    "sha256": "da205a1dcc78a1555012754f4f4d5768858e7432da4ac78717a0cbe41f53506e"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-0.075/VALID_RESULT.json",
+    "sha256": "3dfe82ec4995b3c46cfe8df6032006150d7e620a4fb4b9cad5c2316096916fba"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-0.1/VALID_RESULT.json",
+    "sha256": "57486d558c3cd18d1ebdf21e071e7bfd17985b0ebaf179dd8396e4bd32e8f5d5"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-0.125/VALID_RESULT.json",
+    "sha256": "c003e473bf33e7410880a80651c9aa582afb7dacc4fcd13b987a9f653292d6cf"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-0.25/VALID_RESULT.json",
+    "sha256": "29994580a7ce9596b17ae5dad2b80770b3b74102f05a71b9142f8a649c381538"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-0.5/VALID_RESULT.json",
+    "sha256": "cd43520cdc488b28334ab66e46446aed61d49d192c04d6b8ffa983e063860d07"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-1/VALID_RESULT.json",
+    "sha256": "f06f3415767ef32e962930542921d8031025bb37b06f8d3733f35fbbada49dcf"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-1.5/VALID_RESULT.json",
+    "sha256": "2fb218f6d2dd1a9156dbdd8b2061c9216916e670654555762811ee521e31a4c8"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/tuning/alpha-2/VALID_RESULT.json",
+    "sha256": "121528aa264e87b42b288becf0be793208d409d15b7c6e07b1f69fdc7cb40a41"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/runs/seed-26112103/TEST_RESULT.json",
+    "sha256": "1074b85dd5ac3d02a8b89d725b899e63ea0978d1f80e283d2c9b7d7a20f68ece"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/runs/seed-26112104/TEST_RESULT.json",
+    "sha256": "ba57d24277b8a34d20713f308956547faabc0940b2bc205e48bcc2e6992278d4"
+  },
+  {
+    "path": "results/item_aux_evidence/yelp/item_aux/runs/seed-26112105/TEST_RESULT.json",
+    "sha256": "fb26957d6ad4d8af92bcf1f803ca6f2099f071339a6303fc44b2819ad1e01468"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/PLAN.json",
+    "sha256": "4f88185a4f1bcc4e35818dd9a3d71f865e3b79556057d3a280722c18dff6429b"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/ALPHA_SELECTION.json",
+    "sha256": "eebe57bbceaa6a9a3e5e65b45417147698ddd6a69c296abaf5df82e29100a71d"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-0.025/VALID_RESULT.json",
+    "sha256": "68d54afe06ab82713827f3024fe45612b1b5bd9e596d46f765c12f50e3d36701"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-0.075/VALID_RESULT.json",
+    "sha256": "5535748775272a2c2976fc743056c2e0e99bbb9a3f75697b3362052eba4413a1"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-0.1/VALID_RESULT.json",
+    "sha256": "b8b84cf364d8182006a6b36b54e10dc778d300700b77c18ca0f0939dea35540d"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-0.125/VALID_RESULT.json",
+    "sha256": "aca5df0b53c853e642c7afa20eb3b3ea5d875b8ebc61bcae78ae0f5c110044f4"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-0.25/VALID_RESULT.json",
+    "sha256": "e89da63dea2217050393f1519747161c5736d65e7f2ceab34951817fec0c864e"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-0.5/VALID_RESULT.json",
+    "sha256": "a56bbb346b8dd1112f86b2d0a035ba225a14abd3ef72fba4eb55b4e03c4eca6e"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-1/VALID_RESULT.json",
+    "sha256": "982213c978c5552f65251995cd831aef41a07e1cda513eca8e3621fc8192c9db"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-1.5/VALID_RESULT.json",
+    "sha256": "b5ee71f3d55f3978d82d6326a1ff60555c808c43bcc3738369b8e324292a7557"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/tuning/alpha-2/VALID_RESULT.json",
+    "sha256": "fab3de898dfe7c99ba118049b9b3489a0d7911587f2cad3763dd5de80e379c54"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/runs/seed-26112103/TEST_RESULT.json",
+    "sha256": "a4e2c93f03bed5eaeee8272ccf6c4e1824c38a2b91ab055fdc10b87ea8675533"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/runs/seed-26112104/TEST_RESULT.json",
+    "sha256": "26c9bc6ef453aea77e8431da84d06081796b99e6ef00dbc980f35e0821de07d6"
+  },
+  {
+    "path": "results/item_aux_evidence/ml1m/item_aux/runs/seed-26112105/TEST_RESULT.json",
+    "sha256": "dc7401c8201b917bdc361e244544140de80204371df8219f4c81fd56da3f6eee"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/PLAN.json",
+    "sha256": "c03e03a7d710e8684e5ab8d5825c50f4cdb298cef83d4d128af7f463b64486c2"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/ALPHA_SELECTION.json",
+    "sha256": "3dd2697e01e10ea2bc1edbae021bb5b9ab00ee736c18e523ce2770b50e6f76c2"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-0.025/VALID_RESULT.json",
+    "sha256": "37a720e48b260504d7ffe5ab78da801cc951638a6466507c5530345d9373c23c"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-0.075/VALID_RESULT.json",
+    "sha256": "63d8e09137f6d4bdfd3d0594e6ccc9d259757f873705bce59eb7c9f4f9066883"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-0.1/VALID_RESULT.json",
+    "sha256": "d50c3691c88a2fc6687c2ad4b38c0434e93f1bd756902b3dbd4605e72886b8ee"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-0.125/VALID_RESULT.json",
+    "sha256": "ad995072986c195a5c9731977c03a2935dfdbf048d749c9f744aa0e7776908e6"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-0.25/VALID_RESULT.json",
+    "sha256": "608a87a5e575b6fedf922e13a4e698adfc4dba6f0e7feb0e7bd3ea0bd018283d"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-0.5/VALID_RESULT.json",
+    "sha256": "5c8ffec218ea606e7d61c5f90d4624609a56dac43a9de7b602261283b8bb3ffe"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-1/VALID_RESULT.json",
+    "sha256": "656d80712541343ade9fc5a46cb540c245f8cb5b6a8c5a94e5e2a8c859d671f4"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-1.5/VALID_RESULT.json",
+    "sha256": "dc75ef25e372856f13f15de8d60998e6c94fa0e4a140d014031d37d644b3e994"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/tuning/alpha-2/VALID_RESULT.json",
+    "sha256": "2b90a7a871f02dcc3a0d7ddfbd2fccac7d84927c139becea9594aadc87f64a4b"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/runs/seed-26112103/TEST_RESULT.json",
+    "sha256": "d46564d99330c93c8cdd27f16159c02c67712cb9a57933dd2bb82ec1227b5277"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/runs/seed-26112104/TEST_RESULT.json",
+    "sha256": "1a5be5d862c65e4369b61693ed42bfff39800ccafa01c0b4e42dada6c0a321b1"
+  },
+  {
+    "path": "results/item_aux_evidence/kuairand/item_aux/runs/seed-26112105/TEST_RESULT.json",
+    "sha256": "e42b38bf1ec777fe01656582ebb9ef8eb3bae9fe6c7efe386fcf169f1554d006"
+  }
+]

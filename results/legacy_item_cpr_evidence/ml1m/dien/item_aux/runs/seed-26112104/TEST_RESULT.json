@@ -1,0 +1,26 @@
+{
+  "alpha": 1.0,
+  "alpha_selection_sha256": "1d13585cde9f883e7be86212f4983bd73f5978c69542d4cf383a5a125a89f149",
+  "arm": "item_aux",
+  "backbone": "dien",
+  "dataset": "ml1m",
+  "freeze_sha256": "ceea6fd7376cb3bd6b9a3af9a88197e107e328dde8f3878b045a85cb59513213",
+  "metrics": {
+    "catalog": 3704,
+    "metrics": {
+      "AUC": 0.9041451363052857,
+      "Hit@10": 0.11825107651540245,
+      "Hit@5": 0.07204372308711494,
+      "MRR": 0.05331472798360706,
+      "NDCG@10": 0.05796735473628116,
+      "NDCG@5": 0.04327233705667914
+    },
+    "repeated": 0,
+    "warm": 6038
+  },
+  "model_sha256": "18bcd3eb0b7fd98e24f39013244ceb4bd0bb182aca43ecd3e81f92f444c9f0be",
+  "plan_sha256": "c5d5328740b43d4a769be5b911b2a4f2f5ee79d62568ea45dafa73d3f4c3c3e2",
+  "seed": 26112104,
+  "test_labels_opened": true,
+  "test_used_for_selection": false
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "ml1m",
+  "variant": "mt_cpr_v2_a05_s5",
+  "seed": 26112105,
+  "alpha_inter": 0.5,
+  "alpha_intra": 0.5,
+  "intra_scale": 5.0,
+  "k_pos": 4,
+  "best_epoch": 5,
+  "valid_best_ndcg10": 0.10755375052157581,
+  "metrics": {
+    "metrics": {
+      "AUC": 0.929787462574106,
+      "MRR": 0.09233935390287301,
+      "NDCG@5": 0.08143408961019558,
+      "NDCG@10": 0.10515623076000707,
+      "Hit@5": 0.1257038754554488,
+      "Hit@10": 0.19940377608479629
+    },
+    "rows_total": 6040,
+    "rows_warm": 6038,
+    "rows_oov_target": 2,
+    "rows_repeated_target": 0,
+    "rows_no_negative": 0,
+    "auc_rows": 6038,
+    "catalog_count": 3704
+  },
+  "checkpoint_sha256": "565111e60a0825a0b1c190272500d2cadd30244f5639a0c33499c8ff287ea038",
+  "weights_sha256": "23e8db791c6777cdb152dbce984ca66225e445842f714fde11171a3c3140c6c6"
+}

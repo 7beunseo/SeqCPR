@@ -1,0 +1,362 @@
+[
+  {
+    "backbone": "gru4rec",
+    "method": "Base",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.6304179119504573,
+      "Hit@10": 0.012733408323959505,
+      "Hit@5": 0.007829021372328458,
+      "MRR": 0.006343869641170013,
+      "NDCG@10": 0.006447052369510376,
+      "NDCG@5": 0.004871448910346793
+    },
+    "source": "native_category_cpr_runs\\beauty\\gru4rec\\base\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "8dc76cb009f017109f817719b54bc3eac8f3b2cf14b4333df533f427f92649d1"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Base",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.6263371644073871,
+      "Hit@10": 0.01016872890888639,
+      "Hit@5": 0.006884139482564679,
+      "MRR": 0.00576264091251351,
+      "NDCG@10": 0.005288562580541731,
+      "NDCG@5": 0.004230727754303822
+    },
+    "source": "native_category_cpr_runs\\beauty\\gru4rec\\base\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "12f72326d8d671f78de50491fc13e47c6eb742a7a2e5d5de730893d939bf6d49"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Base",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.6278387070537517,
+      "Hit@10": 0.01079865016872891,
+      "Hit@5": 0.006839145106861642,
+      "MRR": 0.005204207020139693,
+      "NDCG@10": 0.005043879232758022,
+      "NDCG@5": 0.003781844161916027
+    },
+    "source": "native_category_cpr_runs\\beauty\\gru4rec\\base\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "60350e87bf9309ff9d3c5dd153180aab8e832e5e2b409323b0012c2d59da5675"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Item CPR Main",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.5186733223982033,
+      "Hit@10": 0.006074240719910012,
+      "Hit@5": 0.004724409448818898,
+      "MRR": 0.0043922484064314316,
+      "NDCG@10": 0.00421001825286643,
+      "NDCG@5": 0.003776330624533741
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\gru4rec\\runs\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "7586be035c7ebc9eae9781cf627b85cc0d136697872a8228f0501b65052380aa"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Item CPR Main",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.5169352965697398,
+      "Hit@10": 0.006839145106861642,
+      "Hit@5": 0.005534308211473566,
+      "MRR": 0.004860485863856437,
+      "NDCG@10": 0.004744386334206811,
+      "NDCG@5": 0.004329750022930316
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\gru4rec\\runs\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "fa527e9d75bf1a20670f742eba1a23c2bfb8d27a8703cce367416ab9efa48466"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Item CPR Main",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.5133627571382552,
+      "Hit@10": 0.006659167604049494,
+      "Hit@5": 0.004904386951631046,
+      "MRR": 0.004494695149043469,
+      "NDCG@10": 0.0044287527961065064,
+      "NDCG@5": 0.003869891428693509
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\gru4rec\\runs\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "9f011ab5a29d68eb0f76fc0f4d6ac72107b68c4d3625ed511781057ec2f277e3"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Item CPR Aux",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.6314598964655602,
+      "MRR": 0.00766947917270664,
+      "NDCG@5": 0.005757039889207643,
+      "NDCG@10": 0.00797618114227218,
+      "Hit@5": 0.00922384701912261,
+      "Hit@10": 0.01610798650168729
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\gru4rec\\selected\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "41c2157666991abe634b38872a5be39dd10cdbb6717e104bb1064397466da91c"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Item CPR Aux",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.6294322160467487,
+      "MRR": 0.006846080528839681,
+      "NDCG@5": 0.004776497960139846,
+      "NDCG@10": 0.006779170094283317,
+      "Hit@5": 0.008053993250843645,
+      "Hit@10": 0.014263217097862766
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\gru4rec\\selected\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "cf9da630fd8bf4c6a30511efe3752ce04b03bfcbe94534b661d43bd72b1b141a"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "Item CPR Aux",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.6240465341498631,
+      "MRR": 0.007368186425501187,
+      "NDCG@5": 0.005595950247724097,
+      "NDCG@10": 0.007560355176309634,
+      "Hit@5": 0.009448818897637795,
+      "Hit@10": 0.015523059617547807
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\gru4rec\\selected\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "d804c229c406b8f6d9ef149621e8085fa71eb5bcd512bdb0f67050c3613f267c"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "SeqCPR",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.6503357092449285,
+      "MRR": 0.008720947998643602,
+      "NDCG@5": 0.006575393928053796,
+      "NDCG@10": 0.008746813230129748,
+      "Hit@5": 0.010483689538807649,
+      "Hit@10": 0.01732283464566929
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\gru4rec\\selected\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "4df230a849f465387bf7cb2758e953780bd7ed0128bad546ea7f28404d96a79c"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "SeqCPR",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.6468843263062443,
+      "MRR": 0.00962472382470688,
+      "NDCG@5": 0.007739348300002154,
+      "NDCG@10": 0.01008971655284514,
+      "Hit@5": 0.011968503937007874,
+      "Hit@10": 0.019302587176602926
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\gru4rec\\selected\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "73099d05ce07379f35902c87b9c51934cceb719be32853785f0e761808b955bc"
+  },
+  {
+    "backbone": "gru4rec",
+    "method": "SeqCPR",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.6491323793139798,
+      "MRR": 0.009455671063058236,
+      "NDCG@5": 0.007604746203644924,
+      "NDCG@10": 0.009866012848480788,
+      "Hit@5": 0.012103487064116986,
+      "Hit@10": 0.01921259842519685
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\gru4rec\\selected\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "3ce8e1012b502578fa6a612fa86d843492b3eeace6501f4b0f9f8ed1654ea5f6"
+  },
+  {
+    "backbone": "core",
+    "method": "Base",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.774597969716771,
+      "Hit@10": 0.0814398200224972,
+      "Hit@5": 0.055028121484814396,
+      "MRR": 0.04051148042331591,
+      "NDCG@10": 0.04522053781891754,
+      "NDCG@5": 0.03674377872634465
+    },
+    "source": "native_category_cpr_runs\\beauty\\core\\base\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "b8dd0b8d7cd6dfcc0ce4ca1681964a397c2975b85c3bc3b2390ed2c3d1fe766b"
+  },
+  {
+    "backbone": "core",
+    "method": "Base",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7731807486078551,
+      "Hit@10": 0.08395950506186727,
+      "Hit@5": 0.057727784026996624,
+      "MRR": 0.04205894174856246,
+      "NDCG@10": 0.047201701786683384,
+      "NDCG@5": 0.03873373991682067
+    },
+    "source": "native_category_cpr_runs\\beauty\\core\\base\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "4fbe778fefafa4d3fec373ac12e76262be402b72b009972784a7da7e052d26a8"
+  },
+  {
+    "backbone": "core",
+    "method": "Base",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.7731056742022747,
+      "Hit@10": 0.08116985376827897,
+      "Hit@5": 0.054623172103487064,
+      "MRR": 0.04031012721129828,
+      "NDCG@10": 0.04508341189940171,
+      "NDCG@5": 0.03656715730974753
+    },
+    "source": "native_category_cpr_runs\\beauty\\core\\base\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "34bcb2846573fbdcc2a52456a4e5c28d8441ff25260d4f04d61065fbc13e5a4d"
+  },
+  {
+    "backbone": "core",
+    "method": "Item CPR Main",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7094060197513801,
+      "Hit@10": 0.04877390326209224,
+      "Hit@5": 0.03136107986501687,
+      "MRR": 0.025204679754516738,
+      "NDCG@10": 0.02704195570324632,
+      "NDCG@5": 0.021431542401511003
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\core\\runs\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "ca7c5271db2dfa8743f387ce608cde8ae87d1575b3b947e297aac8eee8bc836a"
+  },
+  {
+    "backbone": "core",
+    "method": "Item CPR Main",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7100990469654623,
+      "Hit@10": 0.04670416197975253,
+      "Hit@5": 0.029426321709786277,
+      "MRR": 0.02148891789350403,
+      "NDCG@10": 0.023601801649640906,
+      "NDCG@5": 0.018083228318889415
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\core\\runs\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "dbb7246e038e5c4ebbad9e5f9e40e927a678ad49f900e5b1878fb1d29f308e3c"
+  },
+  {
+    "backbone": "core",
+    "method": "Item CPR Main",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.7073214454901201,
+      "Hit@10": 0.04575928008998875,
+      "Hit@5": 0.029651293588301462,
+      "MRR": 0.02337904755337937,
+      "NDCG@10": 0.0248067898224907,
+      "NDCG@5": 0.019575354181831442
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\core\\runs\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "72caef5db4ef179b5336c95c9149f1b723f9d38148e182828952d394f030666d"
+  },
+  {
+    "backbone": "core",
+    "method": "Item CPR Aux",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7748378050350562,
+      "MRR": 0.040856889684954115,
+      "NDCG@5": 0.037186192731561235,
+      "NDCG@10": 0.045396961074813516,
+      "Hit@5": 0.055523059617547804,
+      "Hit@10": 0.08103487064116985
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\core\\selected\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "e943ae383351e9a0c2c7728713dee7a1fb6966bec7a661a62996088b15a515f5"
+  },
+  {
+    "backbone": "core",
+    "method": "Item CPR Aux",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7731422274473694,
+      "MRR": 0.041671572835588706,
+      "NDCG@5": 0.03823167501576675,
+      "NDCG@10": 0.046728210609091894,
+      "Hit@5": 0.056962879640045,
+      "Hit@10": 0.0832845894263217
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\core\\selected\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "5e0c88228c5480a796b2defec266a58fff4cc49799d3a1c77b333cbe16cd9792"
+  },
+  {
+    "backbone": "core",
+    "method": "Item CPR Aux",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.773387367071387,
+      "MRR": 0.03978736976753446,
+      "NDCG@5": 0.03595928152544928,
+      "NDCG@10": 0.04434380840237534,
+      "Hit@5": 0.05403824521934758,
+      "Hit@10": 0.07995500562429696
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\core\\selected\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "bb3caf8ed9faf02f285f097eef181d881ed34ed33af116efb0b1a049fd816b20"
+  },
+  {
+    "backbone": "core",
+    "method": "SeqCPR",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7766055984897088,
+      "MRR": 0.041533749659815225,
+      "NDCG@5": 0.03765394690884557,
+      "NDCG@10": 0.045934301325742895,
+      "Hit@5": 0.05561304836895388,
+      "Hit@10": 0.08139482564679415
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\core\\selected\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "060e4405c3e0b45443fa3cbdffc022d289c91969829e65de6f42f950a2e6ba70"
+  },
+  {
+    "backbone": "core",
+    "method": "SeqCPR",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7754757545055638,
+      "MRR": 0.04159447482093532,
+      "NDCG@5": 0.03856024239741345,
+      "NDCG@10": 0.046937159525674274,
+      "Hit@5": 0.058357705286839145,
+      "Hit@10": 0.08440944881889764
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\core\\selected\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "739ca0eb2ae39570efd94d31b5321645c3c529e12e01e43dd9f63c6836841767"
+  },
+  {
+    "backbone": "core",
+    "method": "SeqCPR",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.775188001779395,
+      "MRR": 0.04043698410102993,
+      "NDCG@5": 0.036616415781457176,
+      "NDCG@10": 0.044881580174444914,
+      "Hit@5": 0.05453318335208099,
+      "Hit@10": 0.08022497187851518
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\core\\selected\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "4ebd4e7fa1633e3a3605b34a0b789042eaa30c2c217cb08bc51d900b02b753bf"
+  }
+]

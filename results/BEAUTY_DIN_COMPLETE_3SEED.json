@@ -1,0 +1,194 @@
+[
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Base",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7795144595894827,
+      "Hit@10": 0.030596175478065243,
+      "Hit@5": 0.01687289088863892,
+      "MRR": 0.01403519005656985,
+      "NDCG@10": 0.014267816619260094,
+      "NDCG@5": 0.009874476882345225
+    },
+    "source": "native_category_cpr_runs\\beauty\\din\\base\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "a4b535fda2db238e748393c9abe7c067f60c3073c5b2afed61872ccfb9b148d6"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Base",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7795584598533578,
+      "Hit@10": 0.029966254218222722,
+      "Hit@5": 0.01579302587176603,
+      "MRR": 0.014094137263688212,
+      "NDCG@10": 0.013973469632735155,
+      "NDCG@5": 0.009462892069684588
+    },
+    "source": "native_category_cpr_runs\\beauty\\din\\base\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "7d0daca96c3d72ec16d1a5ef9fe02f68c3f1094797e67d5d1bd170c8d97814c3"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Base",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.7832734387743734,
+      "Hit@10": 0.02906636670416198,
+      "Hit@5": 0.016332958380202475,
+      "MRR": 0.014138102767013437,
+      "NDCG@10": 0.013907666741338648,
+      "NDCG@5": 0.009833750250524565
+    },
+    "source": "native_category_cpr_runs\\beauty\\din\\base\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "34955f7f10f529a60bb07c8f114351e33b2bf5a9268e23205ba6a2adf4ff196c"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Item CPR Main",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7158998484635717,
+      "Hit@10": 0.015253093363329584,
+      "Hit@5": 0.008323959505061868,
+      "MRR": 0.008174488190140942,
+      "NDCG@10": 0.007160781157337702,
+      "NDCG@5": 0.004949171116562545
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\din\\runs\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "c633255daf68cef58e876acb8ea7b05b5fe7f34de93ca3c6d9c5caeb6fb83374"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Item CPR Main",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7186456162622524,
+      "Hit@10": 0.01232845894263217,
+      "Hit@5": 0.006749156355455568,
+      "MRR": 0.007391938960495095,
+      "NDCG@10": 0.0060143152691326095,
+      "NDCG@5": 0.0042384548330390145
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\din\\runs\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "7f6a9510125d6cd30dcfdca8dbf213a73c435c1b2967c4ef6f1eead013c6853c"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Item CPR Main",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.7236170679892827,
+      "Hit@10": 0.015433070866141733,
+      "Hit@5": 0.008503937007874015,
+      "MRR": 0.008195827285523856,
+      "NDCG@10": 0.007301032297500726,
+      "NDCG@5": 0.005090989236192737
+    },
+    "source": "native_catalog_item_main_runs\\beauty\\din\\runs\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "c97763d9f2ff3ad48c20f8d63a137e6073c53b41d57a4e19635d80c0ef8b44cc"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Item CPR Aux",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7847024670688096,
+      "MRR": 0.016228238861134073,
+      "NDCG@5": 0.012130307438380145,
+      "NDCG@10": 0.01684690852718097,
+      "Hit@5": 0.020742407199100112,
+      "Hit@10": 0.035410573678290216
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\din\\selected\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "fe615b6172c711fba38bf0e760906056ec8f9c30f5e5759121ea67d897687cda"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Item CPR Aux",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7865656695361268,
+      "MRR": 0.01681589551307716,
+      "NDCG@5": 0.01187872393292526,
+      "NDCG@10": 0.016694321036104232,
+      "Hit@5": 0.01934758155230596,
+      "Hit@10": 0.03428571428571429
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\din\\selected\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "15460a6fa0d826d54a3e02ac639237eae0ef1dd259164235a6dc95aec4779b86"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "Item CPR Aux",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.7851803883354581,
+      "MRR": 0.015096810827993782,
+      "NDCG@5": 0.010654526587777742,
+      "NDCG@10": 0.015621491676848662,
+      "Hit@5": 0.018042744656917884,
+      "Hit@10": 0.03356580427446569
+    },
+    "source": "native_item_aux_full9_runs\\beauty\\din\\selected\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "97ab11eb39933dcb88318d526b47596ae68f1253751ac745dbb9f35c35c4dcc4"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "SeqCPR",
+    "seed": 26112103,
+    "metrics": {
+      "AUC": 0.7749519254000362,
+      "MRR": 0.0185813584214938,
+      "NDCG@5": 0.014457409435341385,
+      "NDCG@10": 0.020103589368954122,
+      "Hit@5": 0.023982002249718786,
+      "Hit@10": 0.0415748031496063
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\din\\selected\\seed-26112103\\TEST_RESULT.json",
+    "sha256": "7f13ac094ad36568a5001b769e1f4a9a47db896e5aebd6360f50da5dbed19bbf"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "SeqCPR",
+    "seed": 26112104,
+    "metrics": {
+      "AUC": 0.7719989181222817,
+      "MRR": 0.018841878503782643,
+      "NDCG@5": 0.014722369676408125,
+      "NDCG@10": 0.020263269885149256,
+      "Hit@5": 0.023667041619797526,
+      "Hit@10": 0.040809898762654666
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\din\\selected\\seed-26112104\\TEST_RESULT.json",
+    "sha256": "81abd846ee0ce94d1304d89e3474f83bca9ed9aa5dd5a3dd1aa876dae3e55cc0"
+  },
+  {
+    "dataset": "beauty",
+    "backbone": "din",
+    "method": "SeqCPR",
+    "seed": 26112105,
+    "metrics": {
+      "AUC": 0.7694563024979651,
+      "MRR": 0.011686954371090132,
+      "NDCG@5": 0.006780607898034605,
+      "NDCG@10": 0.010305058290956673,
+      "Hit@5": 0.011113610798650168,
+      "Hit@10": 0.022137232845894264
+    },
+    "source": "native_ebg_cpr_runs\\beauty\\din\\selected\\seed-26112105\\TEST_RESULT.json",
+    "sha256": "e55f8d7a47596b6c78c5c1ec757231cf3e5f7a44f2bec8ac6172e46154aa4e43"
+  }
+]

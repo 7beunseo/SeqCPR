@@ -214,6 +214,17 @@ Base, Item CPR Main, Item CPR Aux, S³-Rec MAP, CL4SRec, DuoRec, ICLRec을 비�
 
 성능은 **평균 ± 표본 표준편차**, 지표는 0–1 척도다. 주 비교는 3개 학습 시드를 사용한다. 하이퍼파라미터와 체크포인트는 VALID로 선택했다. 보고한 TEST는 개발 중 반복 확인한 연구용 평가 결과다.
 
+### 선택된 하이퍼파라미터 (SASRec, 검증 NDCG@10 기준)
+
+| 데이터셋 | Item CPR Aux (α) | S³-Rec MAP (α) | CL4SRec (α) | DuoRec (α) | ICLRec (α) | SeqCPR (α / τ / β) |
+|---|---:|---:|---:|---:|---:|---:|
+| Sports | 1 | 0.125 | 0.075 | 0.075 | 0.125 | 1 / 150 / 2 |
+| Beauty | 2 | 0.5 | 0.125 | 1 | 0.5 | 1.5 / 20 / 2 |
+| Yelp (Protocol C) | 0.025 | 2 | 0.5 | 0.5 | 0.25 | 1 / 150 / 1 |
+| ML-1M | 2 | 0.25 | 0.075 | 0.5 | 0.25 | 1 / 0 / 2 |
+
+Yelp (Protocol C) 타 백본 선택값: CORE-trm (Item CPR Aux α=0.25, SeqCPR α=0.5, τ=150, β=2), GRU4Rec (Item CPR Aux α=0.1, SeqCPR α=0.075, τ=150, β=2).
+
 ## 백본 비교실험 (진행중)
 
 ### 실험 완료 및 잔여 평가
